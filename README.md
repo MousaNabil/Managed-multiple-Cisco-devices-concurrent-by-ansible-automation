@@ -1,2 +1,4 @@
-# Managed-multiple-Cisco-devices-concurrent-by-ansible-automation
- 
+ansible-navigator run tasks.yml -m stdout  --syntax-check
+playbook: /root/tasks.yml
+
+ansible-navigator run tasks.yml -m stdout 
