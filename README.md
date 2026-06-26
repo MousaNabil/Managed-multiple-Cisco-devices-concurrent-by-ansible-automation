@@ -12,4 +12,4 @@ ansible-navigator doc cisco.ios.facts ansible-navigator doc cisco.ios.banner ans
 ansible-navigator run basics.yml --syntax-check
 
 -------------------------------------------
-Thanks to Eng. Anwer Fouad
+Thanks to Eng. Anwar Fouad
